@@ -3,7 +3,9 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 
-st.title("**Team 12:** Namratha CR,Manya S,Sandesh,Sayed Sahil")
+st.title("Wine Quality: Normal Distribution and Z-Scores")
+st.write("**Problem statement:** A quality-control team measures several properties of product batches. It wants to understand the distribution of each measurement and flag unusually distant values for review.")
+st.write("**Team 12:** Namratha CR, Manya S, Sandesh, Sayed Sahil")
 
 # Load data
 df = pd.read_csv("winequality-red.csv", sep=";")
